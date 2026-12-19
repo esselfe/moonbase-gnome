@@ -1,12 +1,12 @@
           MODULE=gucharmap
-         VERSION=17.0.2
+         VERSION=18.0.0
           SOURCE=$MODULE-$VERSION.tar.bz2
       SOURCE_URL=https://gitlab.gnome.org/GNOME/gucharmap/-/archive/$VERSION/
-      SOURCE_VFY=sha256:d5aa79bee703846af9ba477803e0fd8c8f63d9c7c522a48e64ebf304bfbfe324
+      SOURCE_VFY=sha256:564aca0ed8a25e4880ed5298de033889dfbc11bd49af1d7ee2959a5f46eb8f1d
         WEB_SITE=https://gitlab.gnome.org/GNOME/gucharmap/
             TYPE=meson
          ENTERED=20030421
-         UPDATED=20260824
+         UPDATED=20261219
            SHORT="A GTK+-3 Unicode character map viewer"
 
 cat << EOF
